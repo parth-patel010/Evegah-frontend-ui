@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===============================
+   GLOBAL BASE
+================================ */
+body {
+  @apply bg-white text-[#1E2340];
+  font-family: "Inter", "Segoe UI", Roboto, system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ===============================
+   CUSTOM ANIMATIONS
+================================ */
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* ===============================
+   TYPOGRAPHY
+================================ */
+h1 {
+  @apply text-3xl font-bold tracking-tight;
+}
+
+h2 {
+  @apply text-2xl font-semibold tracking-tight;
+}
+
+h3 {
+  @apply text-xl font-semibold tracking-tight;
+}
+
+h4 {
+  @apply text-lg font-medium;
+}
+
+p {
+  @apply text-base text-gray-500 leading-relaxed;
+}
+
+/* ===============================
+   ADMIN COMPACT VIEW
+================================ */
+.admin-viewport {
+  zoom: 0.9;
+}
+
+@supports not (zoom: 1) {
+  .admin-viewport {
+    transform: scale(0.9);
+    transform-origin: top left;
+    width: 111.111%;
+  }
+}
